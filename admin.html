@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administração | VELLARO</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>VELLARO <span>.</span></h2>
+        <p>PAINEL ADMINISTRATIVO</p>
+
+        <a href="#inicio">Visão geral</a>
+        <a href="#cadastro">Adicionar produto</a>
+        <a href="#inventario">Inventário</a>
+
+        <a href="index.html" class="voltar">← Voltar à loja</a>
+    </aside>
+
+    <main class="conteudo" id="inicio">
+
+        <header class="cabecalho">
+            <div>
+                <span>ADMINISTRAÇÃO</span>
+                <h1>Painel de controle</h1>
+            </div>
+            <a href="index.html">VISUALIZAR LOJA ↗</a>
+        </header>
+
+        <section class="resumo">
+
+            <div class="card-resumo">
+                <span>PRODUTOS CADASTRADOS</span>
+                <strong id="total-produtos">0</strong>
+            </div>
+
+            <div class="card-resumo">
+                <span>ROUPAS</span>
+                <strong id="total-roupas">0</strong>
+            </div>
+
+            <div class="card-resumo">
+                <span>CALÇADOS</span>
+                <strong id="total-calcados">0</strong>
+            </div>
+
+            <div class="card-resumo">
+                <span>RELÓGIOS</span>
+                <strong id="total-relogios">0</strong>
+            </div>
+
+        </section>
+
+        <section class="painel" id="cadastro">
+
+            <div class="titulo">
+                <span>GERENCIAMENTO</span>
+                <h2 id="titulo-formulario">Adicionar produto</h2>
+            </div>
+
+            <form id="form-produto">
+
+                <input type="hidden" id="produto-id">
+
+                <label>Nome do produto</label>
+                <input type="text" id="nome" placeholder="Ex: Camisa Premium" required>
+
+                <label>Descrição</label>
+                <textarea id="descricao" placeholder="Descrição do produto" required></textarea>
+
+                <div class="duas-colunas">
+
+                    <div>
+                        <label>Preço (R$)</label>
+                        <input type="number" id="preco" min="0.01" step="0.01" required>
+                    </div>
+
+                    <div>
+                        <label>Estoque</label>
+                        <input type="number" id="estoque" min="0" step="1" value="0" required>
+                    </div>
+
+                </div>
+
+                <label>Categoria</label>
+
+                <select id="categoria" required>
+                    <option value="roupas">Roupas</option>
+                    <option value="calcados">Calçados</option>
+                    <option value="relogios">Relógios</option>
+                </select>
+
+                <label>Link da imagem</label>
+                <input type="url" id="imagem" placeholder="https://..." required>
+
+                <div class="botoes">
+                    <button type="submit" id="salvar">SALVAR PRODUTO</button>
+                    <button type="button" id="cancelar" hidden>CANCELAR EDIÇÃO</button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <section class="painel" id="inventario">
+
+            <div class="titulo">
+                <span>ESTOQUE DA LOJA</span>
+                <h2>Seus produtos</h2>
+            </div>
+
+            <div id="lista-admin"></div>
+
+        </section>
+
+        <footer>
+            VELLARO. — PAINEL ADMINISTRATIVO
+        </footer>
+
+    </main>
+
+    <script src="js/admin.js"></script>
+
+</body>
+</html>

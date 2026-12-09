@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#090909">
+    <meta name="description" content="VELLARO — Moda, calçados e relógios exclusivos. Elegância, personalidade e sofisticação em cada detalhe.">
+
+    <title>VELLARO | Luxury Fashion</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="topo">
+
+        <a href="#inicio" class="logo">
+            VELLARO<span>.</span>
+        </a>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#roupas">Roupas</a>
+            <a href="#calcados">Calçados</a>
+            <a href="#relogios">Relógios</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <button id="abrir-carrinho">
+            🛒 Carrinho (<span id="quantidade">0</span>)
+        </button>
+
+    </header>
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="banner" id="inicio">
+
+        <div class="banner-conteudo">
+
+            <span class="etiqueta">
+                EXCLUSIVIDADE & ELEGÂNCIA
+            </span>
+
+            <h1>
+                Eleve seu estilo.<br>
+                <span>Vista sua essência.</span>
+            </h1>
+
+            <p>
+                Descubra uma coleção selecionada para quem
+                valoriza elegância, personalidade e sofisticação.
+            </p>
+
+            <a href="#roupas" class="botao">
+                DESCOBRIR COLEÇÃO
+                <span>→</span>
+            </a>
+
+            <div class="banner-assinatura">
+                VELLARO — ESTILO QUE MARCA PRESENÇA.
+            </div>
+
+        </div>
+
+        <div class="banner-imagem">
+            <img
+                src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1200&q=90"
+                alt="Editorial de moda elegante"
+            >
+        </div>
+
+        <div class="banner-numero">
+            01 / 03
+        </div>
+
+    </section>
+
+    <!-- FRASE DE MARCA -->
+    <section class="frase-marca">
+        <span>MODA</span>
+        <span class="separador">✦</span>
+        <span>IDENTIDADE</span>
+        <span class="separador">✦</span>
+        <span>SOFISTICAÇÃO</span>
+    </section>
+
+    <main>
+
+        <!-- ROUPAS -->
+        <section class="produtos" id="roupas">
+
+            <div class="titulo-secao">
+                <div>
+                    <span class="subtitulo">NOSSA SELEÇÃO</span>
+                    <h2>Moda & Vestuário</h2>
+                </div>
+
+                <span class="numero-secao">01</span>
+            </div>
+
+            <p class="descricao-secao">
+                Peças escolhidas para expressar seu estilo em todos os momentos.
+            </p>
+
+            <div class="lista-produtos" id="lista-roupas"></div>
+
+        </section>
+
+        <!-- CALÇADOS -->
+        <section class="produtos secao-calcados" id="calcados">
+
+            <div class="titulo-secao">
+                <div>
+                    <span class="subtitulo">ELEGÂNCIA EM CADA PASSO</span>
+                    <h2>Calçados Exclusivos</h2>
+                </div>
+
+                <span class="numero-secao">02</span>
+            </div>
+
+            <p class="descricao-secao">
+                Calçados selecionados para completar seu estilo
+                com personalidade e sofisticação.
+            </p>
+
+            <div class="lista-produtos" id="lista-calcados"></div>
+
+        </section>
+
+        <!-- RELÓGIOS -->
+        <section class="produtos secao-relogios" id="relogios">
+
+            <div class="titulo-secao">
+                <div>
+                    <span class="subtitulo">TEMPO COM PERSONALIDADE</span>
+                    <h2>Relógios Exclusivos</h2>
+                </div>
+
+                <span class="numero-secao">03</span>
+            </div>
+
+            <p class="descricao-secao">
+                Detalhes que fazem a diferença. Elegância em cada segundo.
+            </p>
+
+            <div class="lista-produtos" id="lista-relogios"></div>
+
+        </section>
+
+    </main>
+
+    <!-- BANNER INSTITUCIONAL -->
+    <section class="destaque">
+
+        <div>
+            <span class="subtitulo">SUA IDENTIDADE, SEU ESTILO</span>
+
+            <h2>
+                O verdadeiro luxo<br>
+                está nos detalhes.
+            </h2>
+
+            <a href="#contato" class="botao">
+                FALE CONOSCO →
+            </a>
+        </div>
+
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contato">
+
+        <span class="subtitulo">ESTAMOS À SUA DISPOSIÇÃO</span>
+
+        <h2>
+            Uma experiência especial começa aqui.
+        </h2>
+
+        <p>
+            Entre em contato e conheça nossa coleção.
+            Será um prazer atender você.
+        </p>
+
+        <a id="whatsapp" href="#" target="_blank" rel="noopener">
+            CONVERSAR PELO WHATSAPP →
+        </a>
+
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <a href="#inicio" class="logo">
+            VELLARO<span>.</span>
+        </a>
+
+        <p>Elegância em cada detalhe.</p>
+
+        <small>
+            © 2026 VELLARO. Todos os direitos reservados.
+        </small>
+
+    </footer>
+
+    <!-- CARRINHO -->
+    <div id="carrinho" class="carrinho">
+
+        <button id="fechar-carrinho">✕</button>
+
+        <span class="subtitulo">SUA SELEÇÃO</span>
+
+        <h2>Meu carrinho</h2>
+
+        <div id="itens-carrinho"></div>
+
+        <h3 id="total">
+            Total: R$ 0,00
+        </h3>
+
+        <button id="finalizar">
+            FINALIZAR PEDIDO
+        </button>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
